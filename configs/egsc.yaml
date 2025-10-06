@@ -1,0 +1,7 @@
+model_config:
+  input_feature_dim: 1
+  conv_filters: [10, 10, 10]
+  bottleneck_size: 10
+  dropout: 0
+
+name: egsc
